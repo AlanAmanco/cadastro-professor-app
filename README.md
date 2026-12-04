@@ -2,6 +2,8 @@
 
 Este repositório contém uma aplicação frontend construída com Angular 17 e Bootstrap. Siga os passos abaixo para configurar e executar a aplicação.
 
+Esta aplicação usa a API do [cadastro-professor](https://github.com/AlanAmanco/cadastro-professor), que precisa estar rodando em http://localhost:8080 (veja o README de lá).
+
 ## Pré-requisitos
 
 Antes de começar, certifique-se de ter o seguinte instalado em sua máquina:
@@ -14,11 +16,11 @@ Antes de começar, certifique-se de ter o seguinte instalado em sua máquina:
 
 1. Clone o Repositório:
 
-   git clone https://github.com/seu-usuario/nome-do-repositorio.git
+   git clone https://github.com/AlanAmanco/cadastro-professor-app.git
 
 2. Navegue até o Diretório da Aplicação:
 
-   cd nome-do-repositorio
+   cd cadastro-professor-app
 
 3. Instale as Dependências do Projeto:
 
